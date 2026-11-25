@@ -1,4 +1,4 @@
-str1 = "abcabcvkv"
+str1 = "abcabcsx"
 str1 = list(str1)
 i = 0
 j=0
@@ -10,15 +10,16 @@ while(j<len(str1)):
         ans.append(str1[j])
         j+=1
     else:
-        ans = str1[i:j]
-        if lenght<len(ans):
-            lenght = len(ans)
-            tem = str(ans)
-            
         while str1[j] in ans:
             ans.pop(0)
             i+=1
-        if str1[j] not in ans:
-            j+=1
-print(f"Longest substring with length {lenght} with string {tem}")
+        
+        ans.append(str1[j])
+        j+=1
+
+    lenght = max(lenght, len(ans))
+            
+print(lenght)
+
+# print(f"Longest substring with length {lenght} with string {tem}")
 

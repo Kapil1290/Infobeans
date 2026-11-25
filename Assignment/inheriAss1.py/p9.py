@@ -1,4 +1,3 @@
-
 class Library:
     def __init__(self, name, id):
         self.__name = name

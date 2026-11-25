@@ -1,4 +1,4 @@
-str1 = "listen"
+str1 = "lisgen"
 str2 = "silent"
 
 check_dict = {}

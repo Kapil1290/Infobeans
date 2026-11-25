@@ -42,6 +42,7 @@ count even and odd digits in number
 - Normal list slicing return new list always
 -GIL (Global Interpreter Lock) allows only one thread executes Python bytecode at a time. 
 -sort(reverse=true) it will convert to descending order
+-method should focus on its responsibility, not on interacting with the user.
 
 
 

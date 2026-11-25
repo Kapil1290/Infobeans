@@ -1,31 +1,19 @@
-str1 = "aaabbbxccd"
+str1 = "aaabbbhvvvgg"
+count = 1
+s = str1[0]
 ans = []
 
-print(len(ans))
-i = 1
-count=1
-
-for i in range(0,len(str1)-1):
-    if str1[i] not in ans:
-        ans.append(str1[i])
-
-    if str1[i]==str1[i+1]:
+for i in range(1,len(str1)):
+    if s == str1[i]:
         count+=1
-    else:
+
+    if s != str1[i]:
+        ans.append(s)
         ans.append(str(count))
-        count=1
-    
-    if i==len(str1)-2 and str1[i+1] not in ans:
-        ans.append(str1[i+1])
-        ans.append("1")
+        count = 1
+        s = str1[i]
 
-
-print(ans)
-
-
-    
-    
-
-
+ans.append(s)
+ans.append(str(count))
 ans = "".join(ans)
 print(ans)
