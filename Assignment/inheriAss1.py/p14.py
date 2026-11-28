@@ -9,7 +9,6 @@ class Father:
     def get_f(self):
         return self.__fname
     
-
 class Mother:
     def __init__(self, Mname):
         self.__Mname = Mname

@@ -1,0 +1,22 @@
+[
+    {
+        "name": "kapil",
+        "id": 101,
+        "add": "Indore"
+    },
+    {
+        "name": "amit",
+        "id": 102,
+        "add": "delhi"
+    },
+    {
+        "name": "hanish",
+        "id": 102,
+        "add": "gujrat"
+    },
+    {
+        "name": "shriyansh",
+        "id": 102,
+        "add": "indore"
+    }
+]
