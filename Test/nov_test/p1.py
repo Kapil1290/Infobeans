@@ -18,7 +18,7 @@ while(j<len(str1)):
         j+=1
 
     lenght = max(lenght, len(ans))
-            
+print(ans)
 print(lenght)
 
 # print(f"Longest substring with length {lenght} with string {tem}")

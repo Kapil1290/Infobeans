@@ -1,4 +1,4 @@
-str1 = "bgaaag"
+str1 = "bgaag"
 lenght = 0
 s = ""
 for i in range(0, len(str1)):

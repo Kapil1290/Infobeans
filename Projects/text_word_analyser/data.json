@@ -1,12 +1,23 @@
 [
      {
-          "book_name": "the dark truth",
-          "book_author": "thomas lema",
-          "book_id": 100
-     },
-     {
           "book_name": "the rock",
           "book_author": "thommy",
-          "book_id": 200
+          "book_id": 200,
+          "book_copies": 5,
+          "book_available": 5
+     },
+     {
+          "book_name": "The gangsters boy",
+          "book_author": "marvilli packi",
+          "book_id": 104,
+          "book_copies": 2,
+          "book_available": 2
+     },
+     {
+          "book_name": "the dark truth",
+          "book_author": "thomas lema",
+          "book_id": 100,
+          "book_copies": 3,
+          "book_available": 3
      }
 ]
