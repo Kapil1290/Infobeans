@@ -1,0 +1,12 @@
+[
+     {
+          "book_name": "the dark truth",
+          "book_author": "thomas lema",
+          "book_id": 100
+     },
+     {
+          "book_name": "the rock",
+          "book_author": "thommy",
+          "book_id": 200
+     }
+]
