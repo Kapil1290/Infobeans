@@ -9,8 +9,6 @@ class Exam(ABC):
     def calc_marks(self,total_marks):
         pass
 
-
-
 class MCQExam(Exam):
     def __init__(self,name,roll):
         super().__init__(name,roll)
