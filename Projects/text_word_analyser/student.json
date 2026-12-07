@@ -1,0 +1,22 @@
+[
+    {
+        "std_name": "kapil",
+        "std_roll": 900,
+        "std_course": "b.tech"
+    },
+    {
+        "std_name": "abhishek",
+        "std_roll": 203,
+        "std_course": "bca"
+    },
+    {
+        "std_name": "alloo",
+        "std_roll": 205,
+        "std_course": "b.tech"
+    },
+    {
+        "std_name": "digvijay",
+        "std_roll": 300,
+        "std_course": "mca"
+    }
+]

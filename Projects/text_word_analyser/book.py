@@ -31,4 +31,7 @@ class Book:
 
     def get_availablity(self):
         return self.__available
+
+    def __str__(self):
+        return f"{self.__book_name}\n{self.__book_author}\n{self.__book_id}"
     

@@ -18,7 +18,7 @@ class BMS:
         if not os.path.exists(self.filename):
             return []
         else:
-            print("PRoblem is here")
+        
             try:
                 with open(self.filename,'r') as f:
                     data = json.load(f)
@@ -33,12 +33,30 @@ class BMS:
             if id == i.get_id():
                 print("data already present......")
                 return 
-
+      
         self.books.append(Book(name,author,id,copies,available))
         self.storing_record()
 
     def get_data(self):
-        print(self.books)
+        return self.books
+
+    def book_update(self,id,available):
+        self.books = self.book_load()
+
+        with open(self.filename,'r') as f:
+            data = json.load(f)
+            for book in data:
+                if book['book_id']==id:
+                    book['book_available'] += available
+                    with open(self.filename,'w') as f:
+                        json.dump(data,f,indent=5)
+                        print("data updated")
+                        break
+            else:
+                print(f"No book present with id : {id}")
+                
+
+
 
     @classmethod
     def delete_book(cls,id):
@@ -63,10 +81,10 @@ class BMS:
 
 
 
-book1 = BMS()
-book1.add_book("the dark truth","thomas lema",100,3,3)
-book1.add_book("the rock","thommy",200,5,5)
-book1.add_book("the rock","thommy",200,3,3)
+# book1 = BMS()
+# book1.add_book("the dark truth","thomas lema",100,3,3)
+# book1.add_book("the rock","thommy",200,5,5)
+# book1.add_book("the rock","thommy",200,3,3)
 
 # book1.get_data()
 

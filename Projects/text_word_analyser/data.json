@@ -11,13 +11,20 @@
           "book_author": "marvilli packi",
           "book_id": 104,
           "book_copies": 2,
-          "book_available": 2
+          "book_available": 5
      },
      {
           "book_name": "the dark truth",
           "book_author": "thomas lema",
           "book_id": 100,
           "book_copies": 3,
-          "book_available": 3
+          "book_available": 5
+     },
+     {
+          "book_name": "The economic land",
+          "book_author": "mr. konve gorbin",
+          "book_id": 202,
+          "book_copies": 2,
+          "book_available": 1
      }
 ]
