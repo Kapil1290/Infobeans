@@ -26,5 +26,12 @@
           "book_id": 202,
           "book_copies": 2,
           "book_available": 1
+     },
+     {
+          "book_name": "python",
+          "book_author": "guido van rossom",
+          "book_id": 201,
+          "book_copies": 1,
+          "book_available": 1
      }
 ]

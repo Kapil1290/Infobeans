@@ -18,5 +18,10 @@
         "std_name": "digvijay",
         "std_roll": 300,
         "std_course": "mca"
+    },
+    {
+        "std_name": "darpan",
+        "std_roll": 400,
+        "std_course": "b.tech"
     }
 ]
