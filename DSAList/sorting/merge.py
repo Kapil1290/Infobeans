@@ -1,39 +1,43 @@
-def divide(arr, start, end):
-    if start<end:
-        
-        mid = start+(end-start)//2
 
-        # left part 
-        divide(arr, start, mid)
 
-        # right part
-        divide(arr, mid+1, end)
-        merge(arr,start, mid, end)
+def merge_sort(arr, start, end):
+    if start==end:
+        return 0
+    
+    mid = start+(end-start)//2
+
+    merge_sort(arr, start, mid)
+
+    merge_sort(arr, mid+1, end)
+
+    merge(arr,start, mid, end)
 
 
 def merge(arr, start, mid, end):
-    ar = []
+    tem = []
     i = start
-    j = mid+1
+    j = mid + 1
+
     while i<=mid and j<=end:
-        if arr[i]<=arr[j]:
-            ar.append(arr[i])
+        if arr[i]<arr[j]:
+            tem.append(arr[i])
             i+=1
         else:
-            ar.append(arr[j])
+            tem.append(arr[j])
             j+=1
 
     while i<=mid:
-        ar.append(arr[i])
+        tem.append(arr[i])
         i+=1
 
     while j<=end:
-        ar.append(arr[j])
+        tem.append(arr[j])
         j+=1
-    
-    for x in range(0,len(ar)):
-        arr[x+start] = ar[x]
 
-arr = [23,33,21,1,2,4]
-divide(arr,0,len(arr)-1)
+    for i in range(0,len(tem)):
+        arr[i+start] = tem[i]
+
+arr = [23,33,4,1,22,0]
+merge_sort(arr,0,5)
+
 print(arr)

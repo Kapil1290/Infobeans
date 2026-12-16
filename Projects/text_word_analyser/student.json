@@ -23,5 +23,10 @@
         "std_name": "darpan",
         "std_roll": 400,
         "std_course": "b.tech"
+    },
+    {
+        "std_name": "Taruna",
+        "std_roll": 101,
+        "std_course": "BSc"
     }
 ]

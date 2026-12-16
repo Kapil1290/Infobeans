@@ -25,6 +25,9 @@ class Book:
 
     def set_copy_avail(self):
         self.__available = self.__available -1
+    
+    def return_books(self):
+        self.__available += 1
 
     def __str__(self):
         return f"{self.__book_name}\n{self.__book_author}"

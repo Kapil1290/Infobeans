@@ -5,14 +5,9 @@ import os
 
 class Student:
     def __init__(self,filename="C:/Users/Lenovo/OneDrive/Documents/Infobeans/Projects/text_word_analyser/data.json"):
-        # self.__name = name
-        # self.__roll = roll
-        # self.__course = course
         self.__filename = filename
-        # self.book_count=0
         self.__books = self.load_books()
         self.students = self.set_data()
-        # self.is_std_available(203)
 
     def save_student(self):
         with open('C:/Users/Lenovo/OneDrive/Documents/Infobeans/Projects/text_word_analyser/student.json','w') as f:
@@ -38,7 +33,6 @@ class Student:
             self.students.append(Student1(name,roll,course))
             self.save_student()
 
-
     def set_data(self):
         if not os.path.exists('C:/Users/Lenovo/OneDrive/Documents/Infobeans/Projects/text_word_analyser/student.json'):
             return []
@@ -59,9 +53,6 @@ class Student:
                 with open(self.__filename, 'w') as f:
                     json.dump([book.to_dict() for book in self.__books],f,indent=4)
                 print("book has allocated to you--------")
-                break
-            else:
-                print("stock unavailable!!!!!!!!")
                 break
         else:
             print("book not avialable")
@@ -84,9 +75,20 @@ class Student:
                 data = json.load(f)
                 # print(data)
                 
-
     def get_roll(self):
         return self.__roll
+
+    def return_book(self,id):
+        self.__books = self.load_books()
+
+        for item in self.__books:
+            if item.get_id() == id :
+                item.return_books()
+                print("Book returned....")
+                break
+        else:
+            print("Book not available......")
+
 
 
 

@@ -1,5 +1,3 @@
-
-
 class Student1:
     def __init__(self,name,roll,course):
         self.__name = name

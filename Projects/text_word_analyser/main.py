@@ -61,6 +61,7 @@ while 1:
 
     elif ch==2:
         while 1:
+            s = Student()
             print("1-Register, 2-get, 3-return 4-exit")
             ch = int(input("Enter number : "))
             if ch==4:
@@ -70,7 +71,7 @@ while 1:
                 name = input("Enter name : ")
                 roll = int(input("Enter roll no. : "))
                 course = input("Enter course : ")
-                s = Student()
+                
                 s.add_student(name,roll,course)
                 print(f"{name}! Now.. you are registered..")
             elif ch==2:
@@ -89,7 +90,7 @@ while 1:
                 # print(Collection.students)
                 # with open('C:/Users/Lenovo/OneDrive/Documents/Infobeans/Projects/text_word_analyser/student.json','r') as f:
                 #     data = json.load(f)
-                s = Student()
+                
                 if s.check_student(roll):
                     id = int(input("Enter ID of book : "))
                     s.get_book(id)
@@ -103,6 +104,14 @@ while 1:
                 #         break
                 # else:
                 #     print("Not registered yet...")
+            
+            elif ch==3:
+                roll = int(input("Enter roll no : "))
+                if s.check_student(roll):
+                    id = int(input("Enter ID of book : "))
+                    s.return_book(id)
+                else:
+                    print("Not registered yet....")
               
 
 
